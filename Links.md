@@ -67,8 +67,5 @@ Why: I don't know.
 
 [try it](http://github.com/example/project/wiki/link_stub.md)
 
-## Linking to pages in a wiki sub directory
-coming soon
-
 ## Linking to pages outside the wiki
 coming soon
