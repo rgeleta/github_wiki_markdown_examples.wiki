@@ -23,11 +23,12 @@ What happens: page shows, but does not render properly
 [try it](link_stub.md)
 
 ### Example rb1 - broken
-Trying to link to the project/wiki page with "_page_" name
+Trying to link to the page in the wiki directory with "_page_" name
 ````
 [DESCRIPTION](wiki/PAGE)
 ````
 What happens: tries to create new page
+
 Why: target page is at owner/project/wiki/page.md,
 this says to go to owner/project/wiki/wiki/page.md
 [try it](wiki/link_stub)
@@ -45,10 +46,13 @@ this says to go to owner/project/wiki/wiki/page.md
 ### Example rb3 - Broken
 Use full URL in link target
 ````
-[DESCRIPTION](http://github.com//gituser/userproject/wiki/Home.md)
+[DESCRIPTION](http://github.com/gituser/userproject/wiki/Home.md)
 ````
 What happens: TBD
-[try it](http://github.com/rgeleta/wiki_demo/wiki/link_stub.md)
-## To pages in a wiki sub directory
 
-## To pages outside the wiki
+[try it](http://github.com/rgeleta/wiki_demo/wiki/link_stub.md)
+## Linking to pages in a wiki sub directory
+coming soon
+
+## Linking to pages outside the wiki
+coming soon
