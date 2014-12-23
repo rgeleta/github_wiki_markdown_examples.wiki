@@ -1,3 +1,4 @@
-- [[Home(works)|Home]]
+- [[Home|Home]]
+- [Pages](Pages)
 - [[Links|Links]]
 - [[Sidebar|Sidebar]]
