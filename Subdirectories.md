@@ -12,6 +12,6 @@ Checking to see if there is a default page.
 ## Example sl.2
 Adding "Home" to link
 ````
-[DESCRIPTION](subdir/Home)
+[DESCRIPTION](10-subdir/Home)
 ````
 [try it](10-subdir/Home)
