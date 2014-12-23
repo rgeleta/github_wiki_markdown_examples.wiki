@@ -2,4 +2,4 @@
 - [Pages](Pages)
 - [[Links|Links]]
 - [[Sidebar|Sidebar]]
-- [Subdirectories](subdir/)
+- [Subdirectories](subdir/Home)
