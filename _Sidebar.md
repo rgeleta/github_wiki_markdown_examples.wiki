@@ -1,2 +1,3 @@
 - [Home(wrong)](Home.md)
-- [Home(right)](/wiki/Home.md)
+- [Home(right)](http://github.com/rgeleta/wiki_demo/wiki/Home.md)
+- [[Home(works)|Home]]
