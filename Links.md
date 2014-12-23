@@ -25,7 +25,7 @@ What happens: page shows, but does not render properly
 [try it](link_stub.md)
 
 ### Example rb1 - broken
-Don't try to link to the page in the wiki directory with "_page_" name
+Don't try to link to the page in the wiki directory using address of "_wiki/page_" 
 ````
 [DESCRIPTION](wiki/PAGE)
 ````
@@ -37,7 +37,7 @@ this says to go to owner/project/wiki/wiki/page.md
 [try it](wiki/link_stub)
 
 ### Example rb2 - broken
-Don't try to link to the /wiki page, with full "_page.md_" filename
+Don't try to link to the page in the wiki directory using address of "_wiki/ page.md_"
 ````
 [DESCRIPTION](wiki/PAGE.md)
 ````
