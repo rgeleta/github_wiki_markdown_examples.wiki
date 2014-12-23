@@ -1,4 +1,4 @@
-# Page names with muliple words in name
+# Page names with multiple words in name
 If you want spaces in the page name shown on the page itself, 
 you have two choices.  You can either:
 
