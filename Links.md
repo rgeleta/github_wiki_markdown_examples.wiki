@@ -1,7 +1,7 @@
 Here are some examples of linking that do and don't work
 In the examples:
-  - the *_UPPERCASE_* words are the ones you would use for your own wiki
-  - the _*lowercase*_ words are "real" names of files or folders in your wiki
+  - the **_UPPERCASE_** words are the ones you would use for your own wiki
+  - the _**lowercase**_ words are "real" names of files or folders in your wiki
 
 ## Linking to pages in wiki root directory
 
@@ -14,11 +14,13 @@ What happens: it works
 [try it](link_stub)
 
 ### Example rb1 - broken
-Trying to link to the project.wiki page with "_page_" name
+Trying to link to the project/wiki page with "_page_" name
 ````
 [DESCRIPTION](wiki/PAGE)
 ````
 What happens: tries to create new page
+Why: target page is at owner/project/wiki/page.md,
+this says to go to owner/project/wiki/wiki/page.md
 [try it](wiki/link_stub)
 
 ### Example rb2 - broken
@@ -27,6 +29,8 @@ Desc: trying to link to the /wiki page, with full "_page.md_" filename
 [DESCRIPTION](wiki/PAGE.md)
 ````
 What happens: tries to create new page
+Why: target page is at owner/project/wiki/page.md,
+this says to go to owner/project/wiki/wiki/page.md
 [try it](wiki/link_stub.md)
 
 ### Example rb3 - Broken
