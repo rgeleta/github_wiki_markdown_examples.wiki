@@ -1,5 +1,5 @@
 - [[Home(works)|Home]]
 - Links
--- [Home(broken)](Home.md)
--- [Home(broken)](http://github.com/rgeleta/wiki_demo/wiki/Home.md)
+ - [Home(broken)](Home.md)
+ - [Home(broken)](http://github.com/rgeleta/wiki_demo/wiki/Home.md)
 - [[Sidebar|Sidebar]]
