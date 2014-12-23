@@ -1,7 +1,7 @@
 - [[Home(works)|Home]]
 - Links
- - Root dir
-  - [Home(broken)](Home.md)
-  - [Home(broken)](http://github.com/rgeleta/wiki_demo/wiki/Home.md)
- - Sub directory
+ - To pages in root directory
+   - [Home(broken)](Home.md)
+   - [Home(broken)](http://github.com/rgeleta/wiki_demo/wiki/Home.md)
+ - To pages in sub directory
 - [[Sidebar|Sidebar]]
