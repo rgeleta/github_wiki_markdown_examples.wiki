@@ -13,6 +13,15 @@ The simplest way
 What happens: it works
 [try it](link_stub)
 
+
+### Example r2 - works
+The simplest way
+````
+[DESCRIPTION](PAGE.md)
+````
+What happens: it works
+[try it](link_stub.md)
+
 ### Example rb1 - broken
 Trying to link to the project/wiki page with "_page_" name
 ````
