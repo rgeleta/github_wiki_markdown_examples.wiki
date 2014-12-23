@@ -14,12 +14,12 @@ What happens: it works
 [try it](link_stub)
 
 
-### Example r2 - works
-The simplest way
+### Example lrbX - broken
+Don't add the _.md_ suffix to pages names
 ````
 [DESCRIPTION](PAGE.md)
 ````
-What happens: it works
+What happens: page shows, but does not render properly
 [try it](link_stub.md)
 
 ### Example rb1 - broken
