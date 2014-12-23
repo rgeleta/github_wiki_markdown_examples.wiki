@@ -1,0 +1,9 @@
+This is a page in the wiki root describing subdirectories.
+
+Linking to pages in the subdirectory 
+
+## Example sl.1
+Checking to see if there is a default page.
+````
+[DESCRIPTION](10-subdir/)
+````
