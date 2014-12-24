@@ -3,4 +3,4 @@
 - [[Links|Links]]
 - [[Images|Images]]
 - [[Sidebar|Sidebar]]
-- [[Subdirectories|10-subdirs/Subdirectories]]
+- [[Sub Directories|Subdirectories]]
