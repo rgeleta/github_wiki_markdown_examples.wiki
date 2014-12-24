@@ -1,4 +1,7 @@
 I haven't gotten the hang of this yet, I'll update this page when I do.
+## Filenames
+When I put a file "Home.md" in a subdirectory, it showed when I thought
+I should be seeing the wiki root's Home.md file.  Don't do this.
 
 This is a page in the wiki root describing subdirectories.
 
