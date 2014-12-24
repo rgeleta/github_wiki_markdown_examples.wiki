@@ -1,5 +1,6 @@
 - [[Home|Home]]
 - [Pages](Pages)
 - [[Links|Links]]
+- [[Images|Images]]
 - [[Sidebar|Sidebar]]
 - [Subdirectories](Subdirectories)

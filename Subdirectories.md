@@ -1,6 +1,8 @@
+I haven't gotten the hang of this yet, I'll update this page when I do.
+
 This is a page in the wiki root describing subdirectories.
 
-Linking to pages in the subdirectory 
+Linking to pages in the subdirectory:
 
 ## Example sl.1
 Checking to see if there is a default page.
