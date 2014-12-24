@@ -1,5 +1,5 @@
 ** Home > 10-Subdir **
 - [Home](Home)
-- [Subdir Home](subdir/)
-- [[Pages|Subdirectory-Pages]]
-- [[Sidebars|Subdirectory-Sidebars]]
+- [[Subdirectories|Subdirectories]]
+  - [[Pages|Subdirectory-Pages]]
+  - [[Sidebars|Subdirectory-Sidebars]]
