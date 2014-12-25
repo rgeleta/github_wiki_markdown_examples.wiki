@@ -6,4 +6,4 @@
 - Subdirectories
   - [[Part 1|Subdirectories]]
   - [[Part 2|Subdirs]]
-
+- [Resources](Resources)
